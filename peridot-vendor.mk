@@ -1979,7 +1979,6 @@ PRODUCT_PACKAGES += \
     wfdhdcphalservice \
     wfdvndservice \
     wifidisplayhalservice \
-    xtra-daemon \
     xtwifi-client \
     qccsyshal@1.2-service \
     wfdservice64 \
