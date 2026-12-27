@@ -5928,38 +5928,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "liblowi_wifihal",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/liblowi_wifihal.so",
-            ],
-            shared_libs: [
-                "liblowi_client",
-                "libcutils",
-                "libutils",
-                "liblog",
-                "libgps.utils",
-                "libloc_base_util",
-                "libloc_mq_client",
-                "liblowi_common",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "liblqe",
     owner: "xiaomi",
     strip: {
@@ -11310,154 +11278,6 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/libtinyxml2_1.so",
             ],
             shared_libs: [
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libtlpd",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libtlpd.so",
-            ],
-            shared_libs: [
-                "libtlpd_internal",
-                "libtlpd_logger",
-                "libdsutils",
-                "libconfigdb",
-                "libtlpd_crypto",
-                "libdiag",
-                "liblog",
-                "libutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libtlpd_configmgr",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libtlpd_configmgr.so",
-            ],
-            shared_libs: [
-                "libtlpd_logger",
-                "libconfigdb",
-                "libdiag",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libtlpd_crypto",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libtlpd_crypto.so",
-            ],
-            shared_libs: [
-                "libssl",
-                "libcrypto",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libtlpd_internal",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libtlpd_internal.so",
-            ],
-            shared_libs: [
-                "libdsutils",
-                "libtlpd_configmgr",
-                "libtlpd_logger",
-                "libconfigdb",
-                "libtlpd_crypto",
-                "libdiag",
-                "liblog",
-                "libutils",
-                "libqmiservices",
-                "libqmi_cci",
-                "libidl",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libtlpd_logger",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libtlpd_logger.so",
-            ],
-            shared_libs: [
-                "libdiag",
-                "liblog",
-                "libtlpd_crypto",
                 "libc++",
                 "libc",
                 "libm",
@@ -34145,15 +33965,6 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "qms-saidl.xml",
-    owner: "xiaomi",
-    src: "proprietary/vendor/etc/vintf/manifest/qms-saidl.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
     name: "qtiradio-saidl.xml",
     owner: "xiaomi",
     src: "proprietary/vendor/etc/vintf/manifest/qtiradio-saidl.xml",
@@ -35453,41 +35264,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "lowi-server",
-    owner: "xiaomi",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/lowi-server",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libgps.utils",
-                "libloc_base_util",
-                "libloc_mq_client",
-                "liblog",
-                "libnl",
-                "libwpa_client",
-                "liblowi_common",
-                "libqmi_cci",
-                "libqmi_common_so",
-                "libdiag",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "nicmd",
     owner: "xiaomi",
     target: {
@@ -35754,59 +35530,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "qms",
-    owner: "xiaomi",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/qms",
-            ],
-            shared_libs: [
-                "libbinder_shim",
-                "libavservices_minijail",
-                "libcutils",
-                "liblog",
-                "libdiag",
-                "libnetutils",
-                "libutils",
-                "libhardware_legacy",
-                "libqmiservices",
-                "libqmi_cci",
-                "libnl",
-                "libidl",
-                "libandroid_net",
-                "libhidlbase",
-                "libwpa_client",
-                "libbinder",
-                "libbinder_ndk",
-                "libjsoncpp",
-                "libselinux",
-                "libshsc",
-                "vendor.qti.hardware.bttpi-V3-ndk",
-                "libprotobuf-cpp-full-21.7",
-                "libz",
-                "libcrypto",
-                "libssl",
-                "libbase",
-                "libcom.android.tethering.connectivity_native",
-                "android.hardware.wifi.supplicant-V1-ndk",
-                "android.hardware.wifi.hostapd-V1-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "qrtr-cfg",
     owner: "xiaomi",
     target: {
@@ -36009,40 +35732,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "shsusrd",
-    owner: "xiaomi",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/shsusrd",
-            ],
-            shared_libs: [
-                "libutils",
-                "libcutils",
-                "libshsc",
-                "libconfigdb",
-                "libcrypto",
-                "libdsutils",
-                "liblog",
-                "libssl",
-                "libqmi_cci",
-                "libqmi_common_so",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "sscrpcd",
     owner: "xiaomi",
     target: {
@@ -36209,39 +35898,6 @@ cc_prebuilt_binary {
                 "libqmi_cci",
                 "libqmi_common_so",
                 "libc++",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "tlpd",
-    owner: "xiaomi",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/tlpd",
-            ],
-            shared_libs: [
-                "libtlpd",
-                "libtlpd_internal",
-                "libtlpd_logger",
-                "libconfigdb",
-                "libtlpd_crypto",
-                "libdsutils",
-                "libdiag",
-                "liblog",
-                "libutils",
-                "libc++",
-                "libc",
                 "libm",
                 "libdl",
             ],
